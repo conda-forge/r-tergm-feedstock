@@ -3,7 +3,7 @@
 
 package:
   name: r-tergm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6cd5f8ea0e1c5b08e2eec245342be5b652d9991d98af8df07dffac18a9d45f4f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
